@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# Logs
+*.log
+
+# Publish output
+publish/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Windows files
+Thumbs.db
